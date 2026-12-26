@@ -169,11 +169,12 @@ footer nav a{padding:8px 0}
 @media(min-width:860px){
   .band{padding:96px 32px}
   .hero{padding-top:36px}
+  /* 2列になる幅では、見出しが半分の幅に2行で収まる大きさにする（1024 で3行に割れたのを直した） */
+  h1{font-size:clamp(34px,4.3vw,56px)}
   .hero .in{grid-template-columns:1fr 1fr;gap:56px;align-items:center}
   .hero.hero-b .in{gap:56px}.hero-b .say{text-align:left}.hero-b .lead{margin-top:16px}.hero-b .get{margin-top:26px}
   .hero-b .scene{display:block}.hero-b .meal{width:340px;margin:0 auto 8px}.hero-b .eg{text-align:center}.hero-b .eg br{display:none}
   .versus strong{font-size:64px}.versus{margin-top:16px}.versus .when{font-size:15px}
-  .hero.hero-c .in{grid-template-columns:1fr 440px}
   .split{grid-template-columns:1fr 1fr;gap:64px;align-items:center}
   .steps{grid-template-columns:repeat(3,1fr);gap:28px}
   .can{grid-template-columns:repeat(2,1fr);gap:16px}
@@ -190,4 +191,5 @@ footer nav a{padding:8px 0}
 .hero-c .sp{margin-top:-6px}.hero .pc{display:none}
 @media(min-width:860px){.hero .sp{display:none}.hero .pc{display:block}}
 .trysec .try{margin-top:2px}
-@media(min-width:860px){.split.trysec{grid-template-columns:1fr 440px}}
+/* 右を 440px に固定するのは、左に見出しが2行で収まる幅から（860 では見出しが割れた） */
+@media(min-width:980px){.split.trysec,.hero.hero-c .in{grid-template-columns:1fr 440px}}
