@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="202" viewBox="0 0 320 202" role="img" aria-labelledby="jcb-card-w-title" font-family="sans-serif" color-interpolation="sRGB">
+<title id="jcb-card-w-title">JCB カード W</title>
+<defs><linearGradient id="jcb-card-w-bg" x1="0" y1="0" x2="1" y2="1" color-interpolation="sRGB"><stop stop-color="#484860"/><stop offset="1" stop-color="#424258"/></linearGradient><clipPath id="jcb-card-w-clip"><rect width="320" height="202" rx="14"/></clipPath></defs>
+<g clip-path="url(#jcb-card-w-clip)">
+<rect width="320" height="202" fill="url(#jcb-card-w-bg)"/>
+
+<rect x="24" y="56" width="32" height="23" rx="5" fill="#c4c9cf"/>
+<g fill="#ffffff">
+<text x="24" y="35" font-size="14" font-weight="700">JCB</text>
+<text x="24" y="119" font-size="26" font-weight="700">W</text>
+<text x="296" y="188" text-anchor="end" font-size="12">JCB</text>
+</g></g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="202" viewBox="0 0 320 202" role="img" aria-labelledby="rakuten-card-standard-title" font-family="sans-serif" color-interpolation="sRGB">
+<title id="rakuten-card-standard-title">楽天カード</title>
+<defs><linearGradient id="rakuten-card-standard-bg" x1="0" y1="0" x2="1" y2="1" color-interpolation="sRGB"><stop stop-color="#d8d8d8"/><stop offset="1" stop-color="#c7c7c7"/></linearGradient><clipPath id="rakuten-card-standard-clip"><rect width="320" height="202" rx="14"/></clipPath></defs>
+<g clip-path="url(#rakuten-card-standard-clip)">
+<rect width="320" height="202" fill="url(#rakuten-card-standard-bg)"/>
+
+<rect x="24" y="56" width="32" height="23" rx="5" fill="#c4c9cf"/>
+<g fill="#161616">
+<text x="24" y="35" font-size="14" font-weight="700">楽天</text>
+<text x="24" y="119" font-size="26" font-weight="700">楽天カード</text>
+</g></g>
+</svg>
