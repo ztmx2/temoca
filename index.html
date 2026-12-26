@@ -4,215 +4,236 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>テモカ｜手持ちのクレカの還元率をお店ごとに比較できる無料アプリ</title>
-<meta name="description" content="いつものコンビニやカフェで、どのクレカを使うとお得？ テモカは、手持ちのカードをお店ごとに還元率の高い順に並べる無料のiPhoneアプリ。スマホのタッチ決済や事前登録などの条件もわかる。カード番号の入力なし、会員登録なし。">
+<meta name="description" content="テモカは、手持ちのクレジットカードの還元率をお店ごとに比べられる無料のiPhoneアプリです。スマホのタッチ決済や事前登録などの条件も確認できます。カード番号の入力や会員登録は不要です。">
 <link rel="canonical" href="https://ztmx2.github.io/temoca/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="テモカ">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="テモカ｜手持ちのクレカの還元率をお店ごとに比較できる無料アプリ">
-<meta property="og:description" content="いつものコンビニやカフェで、どのクレカを使うとお得？ テモカは、手持ちのカードをお店ごとに還元率の高い順に並べる無料のiPhoneアプリ。スマホのタッチ決済や事前登録などの条件もわかる。カード番号の入力なし、会員登録なし。">
+<meta property="og:description" content="テモカは、手持ちのクレジットカードの還元率をお店ごとに比べられる無料のiPhoneアプリです。スマホのタッチ決済や事前登録などの条件も確認できます。カード番号の入力や会員登録は不要です。">
 <meta property="og:url" content="https://ztmx2.github.io/temoca/">
 <meta property="og:image" content="https://ztmx2.github.io/temoca/img/top-share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="テモカで手持ちのクレジットカードの還元率をお店ごとに比較。ローソンでのアプリ画面の例">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="img/top-icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/top-icon-180.png">
-<link rel="stylesheet" href="top.css?v=9bb45e1a">
+<link rel="stylesheet" href="top.css?v=888159f5">
 </head>
-<body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="darkCard" x2="1" y2="1">
-    <stop offset="0" stop-color="#416C99"/>
-    <stop offset="1" stop-color="#203F67"/>
-  </linearGradient><linearGradient id="silver" x2="1" y2="1">
-    <stop offset="0" stop-color="#EDF1F5"/>
-    <stop offset="1" stop-color="#BCC9D6"/>
-  </linearGradient><linearGradient id="coffeeShade">
-    <stop offset="0" stop-color="#DFDCD8"/>
-    <stop offset=".28" stop-color="#FFFFFF"/>
-    <stop offset=".70" stop-color="#FFFEFC"/>
-    <stop offset="1" stop-color="#DDD8D3"/>
-  </linearGradient><linearGradient id="kraft">
-    <stop offset="0" stop-color="#AA7457"/>
-    <stop offset=".39" stop-color="#CC9871"/>
-    <stop offset="1" stop-color="#AB7351"/>
-  </linearGradient><linearGradient id="bread" x2=".3" y2="1">
-    <stop offset="0" stop-color="#FFFCF5"/>
-    <stop offset="1" stop-color="#FAE9D5"/>
-  </linearGradient><g id="chip">
-    <rect x="13" y="18" width="19" height="15"
-          rx="3" fill="#EFF2F5" stroke="#9AAABC"/>
-    <path d="M19 18V33M26 18V33M13 25H32"
-          stroke="#9AAABC"/>
-  </g><g id="nl">
-    <rect x="1" y="1" width="102" height="64"
-          rx="9" fill="url(#darkCard)" stroke="#7796B7"/>
-    <path d="M44 65Q51 24 103 12V28Q69 37 65 65Z"
-          fill="#FFFFFF" opacity=".11"/>
-    <path d="M72 65Q80 44 103 39"
-          stroke="#FFFFFF" stroke-width="1.5"
-          fill="none" opacity=".28"/>
-    <use href="#chip"/>
-    <path d="M14 48H40M14 54H30"
-          stroke="#FFFFFF" stroke-width="2"
-          opacity=".55" stroke-linecap="round"/>
-  </g><g id="rk">
-    <rect x="1" y="1" width="102" height="64"
-          rx="9" fill="url(#silver)" stroke="#A2B1C1"/>
-    <path d="M59 1H84L49 65H24ZM91 1H98L63 65H56Z"
-          fill="#FFFFFF" opacity=".38"/>
-    <use href="#chip"/>
-    <path d="M14 48H40M14 54H30"
-          stroke="#58687C" stroke-width="2"
-          opacity=".65" stroke-linecap="round"/>
-  </g><g id="coffee">
-    <path d="M224 32H338L324 158Q323 169 281 169
-             Q239 169 238 158Z"
-          fill="url(#coffeeShade)"
-          stroke="#D4CEC8" stroke-width="1.5"/>
+<body id="top">
+<svg class="symbols" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path id="arrow" d="M3 12H21M14 5L21 12 14 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <symbol id="store" viewBox="0 0 32 32">
+      <path d="M5 15V28H27V15M10 28V19H16V28M20 19H23V22H20Z"/>
+      <path d="M3 11L6 4H26L29 11V12A3.25 3.25 0 0 1 22.5 12A3.25 3.25 0 0 1 16 12A3.25 3.25 0 0 1 9.5 12A3.25 3.25 0 0 1 3 12Z" fill="var(--tint)"/>
+      <path d="M9.5 12L11 4M16 12V4M22.5 12L21 4"/>
+    </symbol>
+    <symbol id="dining" viewBox="0 0 32 32">
+      <path d="M5 4V11Q5 15 10 15Q15 15 15 11V4M10 4V11M10 15V28"/>
+      <path d="M25 19H19C19 11 21 5 25 4V28" fill="var(--tint)"/>
+    </symbol>
+    <symbol id="sushi" viewBox="0 0 32 32">
+      <path d="M5 18Q3 25 10 25H23Q29 25 27 18"/>
+      <path d="M2 17Q3 6 16 6Q29 6 30 17Q30 20 25 18Q16 15 7 18Q2 20 2 17Z" fill="var(--tint)"/>
+      <path d="M7 17Q7 10 15 6M14 16Q14 10 21 7M21 16Q21 12 26 10M3 28H29"/>
+    </symbol>
+    <symbol id="drugstore" viewBox="0 0 32 32">
+      <rect x="4" y="4" width="24" height="24" rx="6"/>
+      <path d="M13.5 9H18.5V13.5H23V18.5H18.5V23H13.5V18.5H9V13.5H13.5Z" fill="var(--tint)"/>
+    </symbol>
+  </defs>
+</svg>
+<header class="header wrap">
+  <a class="logo" href="#top" aria-label="テモカ トップ"><img src="img/top-icon.svg" alt="" width="40" height="40"><svg viewBox="-6 -4 256 96" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12H61M5 35H70M42 37Q41 65 18 76"/><path d="M96 12H149M89 35H157M113 14V57Q113 74 130 74H151"/><path d="M178 25H236Q237 77 221 77H212M206 8Q205 53 176 76"/></g></svg></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="メニュー"></button>
+  <nav id="links" aria-label="ページ内の案内">
+    <a href="#shops">還元率の比較例</a>
+    <a href="#features">使い方</a>
+    <a href="#faq">よくある質問</a>
+  </nav>
+  <p class="status"><span><i>App Store で</i>公開準備中</span></p>
+</header>
+<main>
+  <section class="opening">
+    <div class="wrap hero">
+      <div class="copy">
+        <p class="eyebrow">iPhoneアプリ「テモカ」</p>
+        <h1>このお店、<br><em>どのカード</em>で払う？</h1>
+        <p class="lead">手持ちのクレジットカードの還元率を、<br>お店ごとに比べられます。</p>
+      </div>
+      <div class="art">
+        <img class="fan" src="img/top-cards.svg" width="680" height="600" alt="" fetchpriority="high">
+        <div class="device">
+          <img src="img/top-screen-lawson.webp" width="603" height="1311" fetchpriority="high" alt="テモカでローソンを選んだ画面。カードごとの還元率と、対象の支払い方法を表示。">
+        </div>
+      </div>
+      <div class="action">
+        <a class="go" href="#shops">還元率の比較を試す<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <ul class="checks"><li>無料</li><li>カード番号の入力なし</li><li>会員登録なし</li></ul>
+      </div>
+    </div>
+  </section>
 
-    <path d="M228 69Q281 83 334 69L327 132
-             Q281 144 235 132Z"
-          fill="url(#kraft)"/>
+  <section class="section wrap demo" id="shops">
+    <div class="title">
+      <h2>同じ5枚でも、<br>お店で変わる還元率</h2>
+      <p>お店を選ぶと、下の5枚が<br>還元率の高い順に並びます。</p>
+    </div>
+    <div id="try">
+      <div class="shops" role="group" aria-label="お店を選ぶ">
+        <button type="button" aria-pressed="true" data-shop="lawson"><svg aria-hidden="true"><use href="#store"/></svg><span>ローソン</span></button>
+        <button type="button" aria-pressed="false" data-shop="gusto"><svg aria-hidden="true"><use href="#dining"/></svg><span>ガスト</span></button>
+        <button type="button" aria-pressed="false" data-shop="sushiro"><svg aria-hidden="true"><use href="#sushi"/></svg><span>スシロー</span></button>
+        <button type="button" aria-pressed="false" data-shop="matsukiyo-cocokara"><svg aria-hidden="true"><use href="#drugstore"/></svg><span>マツキヨ<wbr>ココカラ</span></button>
+      </div>
+      <ol class="rank">
+        <li data-card="smbc-nl" class="win" data-say="ローソンでは、三井住友カード（ナンバーレス）と三菱UFJカードが7%還元"><img src="img/top-card-smbc-nl.svg" alt="" width="320" height="202"><div><p class="nm">三井住友カード（ナンバーレス）</p><p class="pay"><span>スマホのタッチ決済</span></p></div><p class="rt"><b>7</b>%<small>還元</small></p></li>
+        <li data-card="mufg-card" class="win"><img src="img/top-card-mufg-card.svg" alt="" width="320" height="202"><div><p class="nm">三菱UFJカード</p><p class="pay"><span>カードの差し込み</span><span>カードのタッチ</span><span>QUICPay</span></p></div><p class="rt"><b>7</b>%<small>還元</small></p></li>
+        <li data-card="rakuten-card-standard"><img src="img/top-card-rakuten-card-standard.svg" alt="" width="320" height="202"><div><p class="nm">楽天カード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li>
+        <li data-card="jcb-card-w"><img src="img/top-card-jcb-card-w.svg" alt="" width="320" height="202"><div><p class="nm">JCB カード W</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li>
+        <li data-card="d-card"><img src="img/top-card-d-card.svg" alt="" width="320" height="202"><div><p class="nm">dカード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li>
+      </ol>
+      <p class="vh" aria-live="polite"></p>
+      <p class="try-foot">2026年12月26日時点の比較例です。ポイントは各カード会社の条件に応じて付与されます。一部の店舗や支払い方は対象外です。「基本還元」は、このお店での上乗せを確認できていないカードの、基本の還元率です。</p>
 
-    <path d="M231 79Q281 92 331 79
-             M236 123Q281 135 326 123"
-          stroke="#F5DBC0" stroke-width="1.5" fill="none"/>
+      <template data-shop="lawson">
+        <li data-card="smbc-nl" class="win" data-say="ローソンでは、三井住友カード（ナンバーレス）と三菱UFJカードが7%還元"><img src="img/top-card-smbc-nl.svg" alt="" width="320" height="202"><div><p class="nm">三井住友カード（ナンバーレス）</p><p class="pay"><span>スマホのタッチ決済</span></p></div><p class="rt"><b>7</b>%<small>還元</small></p></li>
+        <li data-card="mufg-card" class="win"><img src="img/top-card-mufg-card.svg" alt="" width="320" height="202"><div><p class="nm">三菱UFJカード</p><p class="pay"><span>カードの差し込み</span><span>カードのタッチ</span><span>QUICPay</span></p></div><p class="rt"><b>7</b>%<small>還元</small></p></li>
+        <li data-card="rakuten-card-standard"><img src="img/top-card-rakuten-card-standard.svg" alt="" width="320" height="202"><div><p class="nm">楽天カード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li>
+        <li data-card="jcb-card-w"><img src="img/top-card-jcb-card-w.svg" alt="" width="320" height="202"><div><p class="nm">JCB カード W</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li>
+        <li data-card="d-card"><img src="img/top-card-d-card.svg" alt="" width="320" height="202"><div><p class="nm">dカード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li>
+      </template>
+      <template data-shop="gusto">
+        <li data-card="jcb-card-w" class="win" data-say="ガストでは、JCB カード Wが10.5%還元"><img src="img/top-card-jcb-card-w.svg" alt="" width="320" height="202"><div><p class="nm">JCB カード W</p><p class="pay"><span class="reg">事前登録が必要</span></p></div><p class="rt"><b>10.5</b>%<small>還元</small></p></li>
+        <li data-card="smbc-nl"><img src="img/top-card-smbc-nl.svg" alt="" width="320" height="202"><div><p class="nm">三井住友カード（ナンバーレス）</p><p class="pay"><span>スマホのタッチ決済</span></p></div><p class="rt"><b>7</b>%<small>還元</small></p></li>
+        <li data-card="rakuten-card-standard"><img src="img/top-card-rakuten-card-standard.svg" alt="" width="320" height="202"><div><p class="nm">楽天カード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li>
+        <li data-card="d-card"><img src="img/top-card-d-card.svg" alt="" width="320" height="202"><div><p class="nm">dカード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li>
+        <li data-card="mufg-card"><img src="img/top-card-mufg-card.svg" alt="" width="320" height="202"><div><p class="nm">三菱UFJカード</p></div><p class="rt"><b>0.5</b>%<small>基本還元</small></p></li>
+      </template>
+      <template data-shop="sushiro">
+        <li data-card="mufg-card" class="win" data-say="スシローでは、三菱UFJカードが7%還元"><img src="img/top-card-mufg-card.svg" alt="" width="320" height="202"><div><p class="nm">三菱UFJカード</p><p class="pay"><span>カードの差し込み</span><span>カードのタッチ</span><span>QUICPay</span><span>モバイルオーダー</span></p></div><p class="rt"><b>7</b>%<small>還元</small></p></li>
+        <li data-card="rakuten-card-standard"><img src="img/top-card-rakuten-card-standard.svg" alt="" width="320" height="202"><div><p class="nm">楽天カード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li>
+        <li data-card="jcb-card-w"><img src="img/top-card-jcb-card-w.svg" alt="" width="320" height="202"><div><p class="nm">JCB カード W</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li>
+        <li data-card="d-card"><img src="img/top-card-d-card.svg" alt="" width="320" height="202"><div><p class="nm">dカード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li>
+        <li data-card="smbc-nl"><img src="img/top-card-smbc-nl.svg" alt="" width="320" height="202"><div><p class="nm">三井住友カード（ナンバーレス）</p></div><p class="rt"><b>0.5</b>%<small>基本還元</small></p></li>
+      </template>
+      <template data-shop="matsukiyo-cocokara">
+        <li data-card="d-card" class="win" data-say="マツキヨココカラでは、dカードが3%還元"><img src="img/top-card-d-card.svg" alt="" width="320" height="202"><div><p class="nm">dカード</p></div><p class="rt"><b>3</b>%<small>還元</small></p></li>
+        <li data-card="rakuten-card-standard"><img src="img/top-card-rakuten-card-standard.svg" alt="" width="320" height="202"><div><p class="nm">楽天カード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li>
+        <li data-card="jcb-card-w"><img src="img/top-card-jcb-card-w.svg" alt="" width="320" height="202"><div><p class="nm">JCB カード W</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li>
+        <li data-card="smbc-nl"><img src="img/top-card-smbc-nl.svg" alt="" width="320" height="202"><div><p class="nm">三井住友カード（ナンバーレス）</p></div><p class="rt"><b>0.5</b>%<small>基本還元</small></p></li>
+        <li data-card="mufg-card"><img src="img/top-card-mufg-card.svg" alt="" width="320" height="202"><div><p class="nm">三菱UFJカード</p></div><p class="rt"><b>0.5</b>%<small>基本還元</small></p></li>
+      </template>
+    </div>
+  </section>
 
-    <path d="M217 29L223 15Q225 6 281 6
-             Q337 6 339 15L345 29V37
-             Q281 54 217 37Z"
-          fill="#463B38"/>
+  <section class="section payment">
+    <div class="wrap split">
+      <div class="title">
+        <h2>スマホでタッチ？<br>カードでタッチ？</h2>
+        <p>同じお店でも、還元率の上乗せを受けられる払い方はカードによって異なります。</p>
+      </div>
+      <div><ul class="touch"><li><p class="who"><img src="img/top-card-smbc-nl.svg" alt="" width="320" height="202">三井住友カード（ナンバーレス）</p><dl><div class="on"><dt>スマホでタッチ</dt><dd><b>7</b>%</dd></div><div><dt>カードでタッチ</dt><dd>上乗せなし</dd></div></dl></li><li><p class="who"><img src="img/top-card-mufg-card.svg" alt="" width="320" height="202">三菱UFJカード</p><dl><div><dt>スマホでタッチ</dt><dd>上乗せなし</dd></div><div class="on"><dt>カードでタッチ</dt><dd><b>7</b>%</dd></div></dl></li></ul><p class="note">ローソンの例（テモカに載せている内容、2026年12月26日時点）。一部の店舗や支払い方は対象外です。三菱UFJカードは、Apple Pay の QUICPay なら対象です。三井住友カード（NL）は、55歳以上向けの「55プラン」ならカードのタッチも対象です。</p></div>
+    </div>
+  </section>
 
-    <ellipse cx="281" cy="16" rx="58" ry="10"
-             fill="#746059"/>
-    <ellipse cx="281" cy="15" rx="48" ry="7"
-             fill="#55443E"/>
-    <ellipse cx="306" cy="16" rx="11" ry="2.3"
-             fill="#302826"/>
+  <section class="section wrap split features" id="features">
+    <div class="title">
+        <h2>カード番号の入力も、<br>会員登録も不要</h2>
+        <p>選んだカードの情報は、iPhoneの中だけに保存されます。外部には送りません。</p>
+      </div>
+    <div class="instructions">
+      <ol class="steps">
+        <li><h3>手持ちのカードを選ぶ</h3><p>発行会社、カードの種類、国際ブランドを一覧から選びます。</p></li>
+        <li><h3>お店を選ぶ</h3><p>そのお店での還元率が高い順に、手持ちのカードが並びます。</p></li>
+        <li><h3>支払いの条件を確認する</h3><p>スマホのタッチ決済や事前登録が必要かどうかもわかります。</p></li>
+      </ol>
+    </div>
+  </section>
 
-    <path d="M218 29Q281 46 344 29"
-          fill="none" stroke="#978279" stroke-width="2"/>
-  </g><g id="toast">
-    <path d="M3 41Q3 37 9 33L53 5Q59 1 67 1H198
-             Q212 1 212 9V23Q212 29 205 33
-             L163 60Q157 64 148 64H14Q3 64 3 55Z"
-          fill="#BC8460"/>
+  <section class="section benefits">
+    <div class="wrap">
+      <div class="title">
+        <h2>特典も、保険も、<wbr>まとめて確認</h2>
+        <p>空港ラウンジ、旅行の保険、買い物の補償。<br>手持ちのカードの特典を一覧で見られます。</p>
+      </div>
+      <ul class="can"><li><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#edf3f9"/><g fill="none" stroke="#203f67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h24v5H12zM14 25v12h20V25M24 20v17M24 20c-4 0-8-1.500-8-4.500S21 11 24 20c3-9 8-7.500 8-4.500S28 20 24 20z"/></g></svg><h3>特典</h3><p>種類ごとに、手持ちのカードの分をまとめて見られます。</p></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#edf3f9"/><g fill="none" stroke="#203f67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="13" width="26" height="24" rx="4"/><path d="M11 20h26M18 10v6M30 10v6M18.500 28.500l4 4 7-7.500"/></g></svg><h3>キャンペーン</h3><p>期限の近い順に並びます。申し込んだものに印を付けられます。</p></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#edf3f9"/><g fill="none" stroke="#203f67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 10c4 2.500 8 3.500 12 3.600V24c0 7-5 11.500-12 14.500C17 35.500 12 31 12 24V13.600C16 13.500 20 12.500 24 10z"/><path d="M18.500 24l4 4 7.500-8"/></g></svg><h3>保険</h3><p>どのカードに何が付いているか、受けるための条件と一緒に見られます。</p></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#edf3f9"/><g fill="none" stroke="#203f67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10h13l6 6v22H15zM28 10v6h6M20 23h9M20 28h9M20 33h5"/></g></svg><h3>出典</h3><p>確認した日と、公式サイトなどの出典を開けます。</p></li></ul><p class="note">補償の有無と条件は、必ずカード会社・引受保険会社に確認してください。</p>
+    </div>
+  </section>
+  <section id="faq" class="section wrap split">
+    <div class="title"><h2>よくある質問</h2></div>
+    <div class="faq">
+      <details><summary>ポイントはどこからもらえますか</summary><p>ポイントを付けるのはカード会社です。テモカは手持ちのカードを比較するアプリで、利用しても還元率やポイントの付与条件は変わりません。</p></details>
+      <details><summary>お金はかかりますか</summary><p>無料です。</p></details>
+      <details><summary>どのカードとお店が載っていますか</summary><p>39社のカード240枚と、121のお店を載せています。このうち、お店ごとの上乗せの還元率を載せているカードは28枚です（2026年12月26日時点）。載せてほしいカードは、<a href="support.html">サポートのページ</a>からお知らせください。</p></details>
+      <details><summary>「基本還元」とは何ですか</summary><p>カードの、ふだんの還元率です。そのお店での上乗せを確認できていないときに、基本の還元率を出しています。上乗せがないという意味ではありません。最新の条件は、カード会社の公式サイトで確かめてください。</p></details>
+      <details><summary>情報は新しいですか</summary><p>項目ごとに、確認した日と出典のページを画面に出しています。条件や期間は変わることがあるので、利用の前に公式サイトで確かめてください。</p></details>
+      <details><summary>Android でも使えますか</summary><p>いまは iPhone 用だけです。</p></details>
+    </div>
+  </section>
 
-    <path d="M5 40H156V60H14Q5 60 5 54Z"
-          fill="#F9E5CE"/>
+  <section class="closing">
+    <div class="wrap">
+      <img src="img/top-icon.svg" width="90" height="90" loading="lazy" alt="テモカ">
+      <h2>お会計の前に、<br>手持ちのカードを比較</h2>
+      <p class="status">App Store で公開準備中</p>
+      <p class="promise">無料・カード番号の入力なし・会員登録なし</p>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="logo" href="#top" aria-label="テモカ トップ"><img src="img/top-icon.svg" alt="" width="40" height="40"><svg viewBox="-6 -4 256 96" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12H61M5 35H70M42 37Q41 65 18 76"/><path d="M96 12H149M89 35H157M113 14V57Q113 74 130 74H151"/><path d="M178 25H236Q237 77 221 77H212M206 8Q205 53 176 76"/></g></svg></a>
+  <nav aria-label="このページの下の案内"><a href="support.html">サポート・お問い合わせ</a><a href="privacy.html">プライバシーポリシー</a></nav>
+  <p>還元率や特典の内容、適用条件は変わることがあります。ご利用の前に、公式サイトで最新の情報をご確認ください。テモカは、カード会社やお店の公式アプリではありません。カードの発行やポイントの付与は行いません。</p>
+  <p>運営　テモカ運営</p>
+</footer>
+<script>
+const demo = document.getElementById('try');
+const ranking = demo.querySelector('.rank');
+const announcement = demo.querySelector('[aria-live]');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
-    <path d="M155 43L210 9V22Q210 27 203 31
-             L162 57Q159 59 155 60Z"
-          fill="#D5A27D"/>
-
-    <path d="M4 39Q4 36 11 32L54 5Q60 1 67 1H198
-             Q220 1 207 12L164 40Q158 45 149 45
-             H15Q4 45 4 39Z"
-          fill="#D89D70"/>
-
-    <path d="M14 37L60 8Q64 6 71 6H194
-             Q203 6 198 10L156 37Q153 40 146 40
-             H19Q11 40 14 37Z"
-          fill="url(#bread)"/>
-
-    <path d="M48 30L50 29M81 15H83M135 32L137 31
-             M163 15H164M32 52H34M113 50H115"
-          fill="none" stroke="#D6B595"
-          stroke-width="2" stroke-linecap="round"/>
-  </g><g id="sandwich">
-    <use href="#toast" y="60"/>
-
-    <path d="M9 95H152L206 60V71L156 103H11Z"
-          fill="#F4E2C8"/>
-
-    <!-- トマト -->
-    <path d="M7 86H151L206 51V64L157 98
-             L123 101L84 98L48 100L9 97Z"
-          fill="#C65E4D"/>
-
-    <path d="M9 85Q32 78 56 86Q90 77 122 86
-             L148 84L202 47L211 52L158 91
-             Q133 93 114 90Q94 87 66 94
-             Q47 87 29 91L6 90Z"
-          fill="#FFF8EC"/>
-
-    <!-- ハム -->
-    <path d="M8 67H153L208 30V52L159 85
-             Q139 90 117 83Q89 79 65 85
-             Q48 90 34 83L7 85Z"
-          fill="#B9665F"/>
-
-    <path d="M7 69Q27 65 47 73Q63 79 86 71
-             Q106 64 131 71Q146 75 160 68
-             L204 38Q218 37 205 47L159 78
-             Q140 84 121 77Q108 72 87 78
-             Q56 86 42 78Q29 73 9 79Q1 78 7 69Z"
-          fill="#F3ACA2"/>
-
-    <!-- レタス -->
-    <path d="M7 56H151L208 21L214 32L202 38
-             Q201 49 190 46L177 58Q175 67 163 64
-             Q159 77 143 70Q125 77 109 70
-             Q96 66 78 73Q68 76 58 69
-             Q42 76 26 69Q17 74 7 69L0 63Z"
-          fill="#698456"/>
-
-    <path d="M6 58H151L205 24L208 33L157 65
-             Q148 72 128 65L91 65Q75 71 53 65
-             Q34 71 10 65Z"
-          fill="#9EBB73"/>
-
-    <use href="#toast"/>
-  </g><g id="mealA">
-    <ellipse cx="200" cy="176" rx="165" ry="14"
-             fill="#E5E4E2"/>
-    <ellipse cx="281" cy="168" rx="62" ry="8"
-             fill="#D2CDCA"/>
-
-    <use href="#coffee"/>
-
-    <ellipse cx="133" cy="179" rx="105" ry="8"
-             fill="#D2CDCA"/>
-    <use href="#sandwich" x="43" y="55"/>
-  </g></defs></svg>
-<header class="top"><a class="word" href="#" aria-label="テモカ"><svg viewBox="-6 -4 256 96" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><path d="M14 12H61M5 35H70M42 37Q41 65 18 76"/><path d="M96 12H149M89 35H157M113 14V57Q113 74 130 74H151"/><path d="M178 25H236Q237 77 221 77H212M206 8Q205 53 176 76"/></g></svg></a><nav><a class="ask" href="#faq">よくある質問</a></nav></header><main>
-<section class="band hero hero-b"><div class="in"><div class="say"><h1>お店を選ぶだけで<br><b>お得な１枚がわかる</b></h1><p class="lead phrase">手持ちの<wbr>クレジットカードの<wbr>中から、<wbr>そのお店で<wbr>還元率の高い<wbr>カードを、<wbr>払う前に<wbr>確かめられる<wbr> iPhone アプリです。</p><div class="pc"><div class="get"><p class="soon"><i></i>App Store で公開準備中</p><p><a class="go" href="#shops">お店ごとの例を試す</a></p><p class="promise">無料・カード番号の入力なし・会員登録なし</p></div></div></div>
-<div class="center"><div class="scene"><div class="meal"><svg viewBox="22 -2 350 196" role="img" aria-label="サンドイッチとコーヒー"><use href="#mealA"/></svg></div><p class="eg">たとえば コンビニで<br>1,000円の買い物</p></div><ul class="versus"><li><p class="when">いつもの１枚だと</p><svg viewBox="0 0 104 66" aria-hidden="true"><use href="#rk"/></svg><span>1％還元</span><p><strong>10</strong><span>ポイント</span></p></li><li><p class="when">テモカで選ぶと</p><svg viewBox="0 0 104 66" aria-hidden="true"><use href="#nl"/></svg><span>7％還元</span><p><strong>70</strong><span>ポイント</span></p></li></ul><p class="note">計算の例です。カード、お店、払い方で変わります。</p><div class="sp"><div class="get"><p class="soon"><i></i>App Store で公開準備中</p><p><a class="go" href="#shops">お店ごとの例を試す</a></p><p class="promise">無料・カード番号の入力なし・会員登録なし</p></div></div></div></div></section>
-<section class="band sky" id="shops"><div class="in split trysec"><div><h2>お店が変わると<br><b>お得な１枚も変わる</b></h2><p class="lead">たとえば、この5枚を持っているとします。</p></div><div class="try" id="try">
-<div class="try-head"><p>お店を押してみてください</p>
-<div class="shops"><button type="button" data-shop="lawson" aria-pressed="true"><img src="img/top-shop-lawson.svg" alt="" width="80" height="80"><span>ローソン</span></button><button type="button" data-shop="gusto" aria-pressed="false"><img src="img/top-shop-gusto.svg" alt="" width="80" height="80"><span>ガスト</span></button><button type="button" data-shop="sushiro" aria-pressed="false"><img src="img/top-shop-sushiro.svg" alt="" width="80" height="80"><span>スシロー</span></button><button type="button" data-shop="matsukiyo-cocokara" aria-pressed="false"><img src="img/top-shop-matsukiyo-cocokara.svg" alt="" width="80" height="80"><span>マツキヨ<wbr>ココカラ</span></button></div></div>
-<ol class="rank"><li data-card="smbc-nl" class="win" data-say="ローソンでは、三井住友カード（ナンバーレス）と三菱UFJカードが7%還元"><img src="img/top-card-smbc-nl.svg" alt="" width="320" height="202"><div><p class="nm">三井住友カード（ナンバーレス）</p><p class="pay"><span>スマホのタッチ決済</span></p></div><p class="rt"><b>7</b>%<small>還元</small></p></li><li data-card="mufg-card" class="win"><img src="img/top-card-mufg-card.svg" alt="" width="320" height="202"><div><p class="nm">三菱UFJカード</p><p class="pay"><span>カードの差し込み</span><span>カードのタッチ</span><span>QUICPay</span></p></div><p class="rt"><b>7</b>%<small>還元</small></p></li><li data-card="rakuten-card-standard"><img src="img/top-card-rakuten-card-standard.svg" alt="" width="320" height="202"><div><p class="nm">楽天カード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li><li data-card="jcb-card-w"><img src="img/top-card-jcb-card-w.svg" alt="" width="320" height="202"><div><p class="nm">JCB カード W</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li><li data-card="d-card"><img src="img/top-card-d-card.svg" alt="" width="320" height="202"><div><p class="nm">dカード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li></ol>
-<p class="vh" aria-live="polite"></p>
-<p class="try-foot">この5枚を持っている場合の例（テモカに載せている内容、2026年12月26日時点）。一部の店舗や支払い方は対象外です。「基本還元」は、このお店での上乗せを確認できていないカードの、基本の還元率です。</p>
-<template data-shop="lawson"><li data-card="smbc-nl" class="win" data-say="ローソンでは、三井住友カード（ナンバーレス）と三菱UFJカードが7%還元"><img src="img/top-card-smbc-nl.svg" alt="" width="320" height="202"><div><p class="nm">三井住友カード（ナンバーレス）</p><p class="pay"><span>スマホのタッチ決済</span></p></div><p class="rt"><b>7</b>%<small>還元</small></p></li><li data-card="mufg-card" class="win"><img src="img/top-card-mufg-card.svg" alt="" width="320" height="202"><div><p class="nm">三菱UFJカード</p><p class="pay"><span>カードの差し込み</span><span>カードのタッチ</span><span>QUICPay</span></p></div><p class="rt"><b>7</b>%<small>還元</small></p></li><li data-card="rakuten-card-standard"><img src="img/top-card-rakuten-card-standard.svg" alt="" width="320" height="202"><div><p class="nm">楽天カード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li><li data-card="jcb-card-w"><img src="img/top-card-jcb-card-w.svg" alt="" width="320" height="202"><div><p class="nm">JCB カード W</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li><li data-card="d-card"><img src="img/top-card-d-card.svg" alt="" width="320" height="202"><div><p class="nm">dカード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li></template><template data-shop="gusto"><li data-card="jcb-card-w" class="win" data-say="ガストでは、JCB カード Wが10.5%還元"><img src="img/top-card-jcb-card-w.svg" alt="" width="320" height="202"><div><p class="nm">JCB カード W</p><p class="pay"><span class="reg">事前登録が必要</span></p></div><p class="rt"><b>10.5</b>%<small>還元</small></p></li><li data-card="smbc-nl"><img src="img/top-card-smbc-nl.svg" alt="" width="320" height="202"><div><p class="nm">三井住友カード（ナンバーレス）</p><p class="pay"><span>スマホのタッチ決済</span></p></div><p class="rt"><b>7</b>%<small>還元</small></p></li><li data-card="rakuten-card-standard"><img src="img/top-card-rakuten-card-standard.svg" alt="" width="320" height="202"><div><p class="nm">楽天カード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li><li data-card="d-card"><img src="img/top-card-d-card.svg" alt="" width="320" height="202"><div><p class="nm">dカード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li><li data-card="mufg-card"><img src="img/top-card-mufg-card.svg" alt="" width="320" height="202"><div><p class="nm">三菱UFJカード</p></div><p class="rt"><b>0.5</b>%<small>基本還元</small></p></li></template><template data-shop="sushiro"><li data-card="mufg-card" class="win" data-say="スシローでは、三菱UFJカードが7%還元"><img src="img/top-card-mufg-card.svg" alt="" width="320" height="202"><div><p class="nm">三菱UFJカード</p><p class="pay"><span>カードの差し込み</span><span>カードのタッチ</span><span>QUICPay</span><span>モバイルオーダー</span></p></div><p class="rt"><b>7</b>%<small>還元</small></p></li><li data-card="rakuten-card-standard"><img src="img/top-card-rakuten-card-standard.svg" alt="" width="320" height="202"><div><p class="nm">楽天カード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li><li data-card="jcb-card-w"><img src="img/top-card-jcb-card-w.svg" alt="" width="320" height="202"><div><p class="nm">JCB カード W</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li><li data-card="d-card"><img src="img/top-card-d-card.svg" alt="" width="320" height="202"><div><p class="nm">dカード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li><li data-card="smbc-nl"><img src="img/top-card-smbc-nl.svg" alt="" width="320" height="202"><div><p class="nm">三井住友カード（ナンバーレス）</p></div><p class="rt"><b>0.5</b>%<small>基本還元</small></p></li></template><template data-shop="matsukiyo-cocokara"><li data-card="d-card" class="win" data-say="マツキヨココカラでは、dカードが3%還元"><img src="img/top-card-d-card.svg" alt="" width="320" height="202"><div><p class="nm">dカード</p></div><p class="rt"><b>3</b>%<small>還元</small></p></li><li data-card="rakuten-card-standard"><img src="img/top-card-rakuten-card-standard.svg" alt="" width="320" height="202"><div><p class="nm">楽天カード</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li><li data-card="jcb-card-w"><img src="img/top-card-jcb-card-w.svg" alt="" width="320" height="202"><div><p class="nm">JCB カード W</p></div><p class="rt"><b>1</b>%<small>基本還元</small></p></li><li data-card="smbc-nl"><img src="img/top-card-smbc-nl.svg" alt="" width="320" height="202"><div><p class="nm">三井住友カード（ナンバーレス）</p></div><p class="rt"><b>0.5</b>%<small>基本還元</small></p></li><li data-card="mufg-card"><img src="img/top-card-mufg-card.svg" alt="" width="320" height="202"><div><p class="nm">三菱UFJカード</p></div><p class="rt"><b>0.5</b>%<small>基本還元</small></p></li></template>
-</div></div></section>
-<section class="band"><div class="in"><h2>スマホでタッチ？<br><b>カードでタッチ？</b></h2><p class="lead">同じお店でも、カードによって、お得な払い方が逆になることがあります。</p><ul class="touch"><li><p class="who"><img src="img/top-card-smbc-nl.svg" alt="" width="320" height="202">三井住友カード（ナンバーレス）</p><dl><div class="on"><dt>スマホでタッチ</dt><dd><b>7</b>%</dd></div><div><dt>カードでタッチ</dt><dd>上乗せなし</dd></div></dl></li><li><p class="who"><img src="img/top-card-mufg-card.svg" alt="" width="320" height="202">三菱UFJカード</p><dl><div><dt>スマホでタッチ</dt><dd>上乗せなし</dd></div><div class="on"><dt>カードでタッチ</dt><dd><b>7</b>%</dd></div></dl></li></ul><p class="note">ローソンの例（テモカに載せている内容、2026年12月26日時点）。一部の店舗や支払い方は対象外です。三菱UFJカードは、Apple Pay の QUICPay なら対象です。三井住友カード（NL）は、55歳以上向けの「55プラン」ならカードのタッチも対象です。</p></div></section>
-<section class="band grey"><div class="in split"><div><h2>覚えなくても<br><b>お店を選ぶだけ</b></h2><p class="lead">持っているカードを一覧から選んでおくと、お店ごとに還元率の高い順に並びます。払い方の条件も、同じ画面でわかります。</p></div><div style="max-width:300px;margin:0 auto"><div class="phone"><img src="img/top-screen-lawson.webp" alt="ローソンの画面。手持ちのカードが還元率の高い順に並ぶ" width="603" height="1311"></div></div></div></section>
-<section class="band mint"><div class="in"><h2>特典も、保険も<br><b>まとめて確認</b></h2><p class="lead">空港ラウンジ、旅行の保険、買い物の補償。カードには、使っていない特典が付いていることがあります。テモカなら、手持ちのカードの分をまとめて見られます。</p><ul class="can"><li><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#edf3f9"/><g fill="none" stroke="#203f67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h24v5H12zM14 25v12h20V25M24 20v17M24 20c-4 0-8-1.500-8-4.500S21 11 24 20c3-9 8-7.500 8-4.500S28 20 24 20z"/></g></svg><h3>特典</h3><p>種類ごとに、手持ちのカードの分をまとめて見られます。</p></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#edf3f9"/><g fill="none" stroke="#203f67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="13" width="26" height="24" rx="4"/><path d="M11 20h26M18 10v6M30 10v6M18.500 28.500l4 4 7-7.500"/></g></svg><h3>キャンペーン</h3><p>期限の近い順に並びます。申し込んだものに印を付けられます。</p></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#edf3f9"/><g fill="none" stroke="#203f67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 10c4 2.500 8 3.500 12 3.600V24c0 7-5 11.500-12 14.500C17 35.500 12 31 12 24V13.600C16 13.500 20 12.500 24 10z"/><path d="M18.500 24l4 4 7.500-8"/></g></svg><h3>保険</h3><p>どのカードに何が付いているか、受けるための条件と一緒に見られます。</p></li><li><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#edf3f9"/><g fill="none" stroke="#203f67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10h13l6 6v22H15zM28 10v6h6M20 23h9M20 28h9M20 33h5"/></g></svg><h3>出典</h3><p>確認した日と、公式サイトなどの出典を開けます。</p></li></ul><p class="note">補償の有無と条件は、必ずカード会社・引受保険会社に確認してください。</p></div></section>
-<section class="band"><div class="in"><h2>カード番号は<br><b>いりません</b></h2><ul class="safe"><li>カードの種類を選ぶだけで使えます</li><li>会員登録はありません</li><li>登録したカードの情報は iPhone の中だけに保存し、外部に送りません</li></ul></div></section>
-<section class="band" id="faq"><div class="in"><h2>よくある質問</h2><div class="faq"><details><summary>いつも70ポイントもらえますか</summary><p>70ポイントは、1,000円の全部が7％還元の対象になったときの計算の例です。実際のポイントは、カード、お店、払い方、ポイントが付く金額の区切りで変わります。</p></details><details><summary>お金はかかりますか</summary><p>無料です。</p></details><details><summary>どのカードとお店が載っていますか</summary><p>39社のカード240枚と、121のお店を載せています。このうち、お店ごとの上乗せの還元率を載せているカードは28枚です（2026年12月26日時点）。載せてほしいカードは、サポートのページからお知らせください。</p></details><details><summary>「基本還元」とは何ですか</summary><p>カードの、ふだんの還元率です。そのお店での上乗せを確認できていないときに、基本の還元率を出しています。上乗せがないという意味ではありません。最新の条件は、カード会社の公式サイトで確かめてください。</p></details><details><summary>情報は新しいですか</summary><p>項目ごとに、確認した日と出典のページを画面に出しています。条件や期間は変わることがあるので、利用の前に公式サイトで確かめてください。</p></details><details><summary>Android でも使えますか</summary><p>いまは iPhone 用だけです。</p></details></div></div></section><section class="band navy center last"><div class="in"><div class="icon"><svg viewBox="0 0 128 128" role="img" aria-label="テモカのアイコン"><defs><linearGradient id="ig2" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#345C8A"/><stop offset="1" stop-color="#142D4C"/></linearGradient></defs><rect width="128" height="128" fill="url(#ig2)"/><g transform="rotate(-24 63 86)"><rect x="32" y="22" width="74" height="50" rx="8" fill="#F0C987" stroke="#203F67" stroke-width="2.8"/></g><g transform="rotate(-11 63 86)"><rect x="25" y="34" width="80" height="53" rx="8" fill="#83C9BF" stroke="#203F67" stroke-width="2.8"/></g><rect x="19" y="49" width="89" height="57" rx="9" fill="#FFFFFF" stroke="#203F67" stroke-width="2.8"/><rect x="21" y="61" width="85" height="8" fill="#C2D7EC"/><rect x="30" y="80" width="15" height="10" rx="2.5" fill="#7B9DBF"/><circle cx="94" cy="91" r="20" fill="#FFFFFF"/><circle cx="94" cy="91" r="16.5" fill="#2B765C"/><path d="M85 91L91 97L103 84" fill="none" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h2>手持ちのクレカで<br>お得な１枚がわかる</h2><div class="get"><p class="soon"><i></i>App Store で公開準備中</p><p class="promise">無料・カード番号の入力なし・会員登録なし</p></div></div></section></main><footer><div class="in"><nav aria-label="このページの下の案内"><a href="support.html">サポート・お問い合わせ</a><a href="privacy.html">プライバシーポリシー</a></nav><p>還元率や特典の内容、適用条件は変わることがあります。ご利用の前に、公式サイトで最新の情報をご確認ください。テモカは、カード会社やお店の公式アプリではありません。</p><p>運営　テモカ運営</p></div></footer><script>// 試せる見本。お店のボタンを押すと、手持ちのカードの順番が入れ替わる。数字は demo-data.json（アプリと同じ計算）から。
-{
-  const box = document.getElementById("try");
-  const list = box.querySelector(".rank");
-  const say = box.querySelector("[aria-live]");
-  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const show = (id) => {
-    const before = new Map([...list.children].map((li) => [li.dataset.card, li.getBoundingClientRect().top]));
-    const next = box.querySelector(`template[data-shop="${id}"]`).content.cloneNode(true);
-    list.replaceChildren(next);
-    for (const b of box.querySelectorAll(".shops button")) b.setAttribute("aria-pressed", String(b.dataset.shop === id));
-    if (!calm) for (const li of list.children) {
-      const from = before.get(li.dataset.card);
-      if (from === undefined) continue;
-      const dy = from - li.getBoundingClientRect().top;
-      if (dy) li.animate([{ transform: `translateY(${dy}px)` }, { transform: "none" }], { duration: 420, easing: "cubic-bezier(.2,.8,.2,1)" });
-    }
-    say.textContent = list.firstElementChild.dataset.say;
-  };
-  box.addEventListener("click", (e) => { const b = e.target.closest("button[data-shop]"); if (b) show(b.dataset.shop); });
+const menu = document.querySelector('.menu');
+const links = document.getElementById('links');
+function closeMenu() {
+  menu.setAttribute('aria-expanded', 'false');
 }
+menu.addEventListener('click', () => {
+  menu.setAttribute('aria-expanded', String(menu.getAttribute('aria-expanded') !== 'true'));
+});
+document.addEventListener('click', event => {
+  if (!menu.contains(event.target)) closeMenu();
+});
+document.addEventListener('focusin', event => {
+  if (!links.contains(event.target) && event.target !== menu) closeMenu();
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+    closeMenu();
+    menu.focus();
+  }
+});
+
+demo.querySelector('.shops').addEventListener('click', event => {
+  const selected = event.target.closest('button[data-shop]');
+  if (!selected || selected.getAttribute('aria-pressed') === 'true') return;
+
+  const rows = demo.querySelector(`template[data-shop="${selected.dataset.shop}"]`);
+  ranking.replaceChildren(rows.content.cloneNode(true));
+  for (const button of demo.querySelectorAll('.shops button')) {
+    button.setAttribute('aria-pressed', String(button === selected));
+  }
+  announcement.textContent = ranking.firstElementChild.dataset.say;
+  if (!reducedMotion.matches && ranking.animate) {
+    ranking.animate(
+      [{ opacity: 0.5, transform: 'translateY(5px)' }, { opacity: 1, transform: 'none' }],
+      { duration: 220, easing: 'ease-out' }
+    );
+  }
+});
 </script>
 </body>
 </html>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 600" fill="none">
+  <defs>
+    <linearGradient id="navy" x2=".83" y2="1">
+      <stop stop-color="#507ca7"/><stop offset=".45" stop-color="#203f67"/><stop offset="1" stop-color="#102642"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="1" y1="0" x2=".18" y2=".92">
+      <stop stop-color="#c1e5de"/><stop offset=".35" stop-color="#83c9bf"/><stop offset="1" stop-color="#347b79"/>
+    </linearGradient>
+    <linearGradient id="metal" x2=".8" y2="1">
+      <stop stop-color="#bc9252"/><stop offset=".26" stop-color="#ffe7b0"/><stop offset=".54" stop-color="#edc482"/>
+      <stop offset=".78" stop-color="#fff1cc"/><stop offset="1" stop-color="#be924c"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="1" y2=".3">
+      <stop stop-color="white" stop-opacity=".85"/><stop offset=".67" stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-color="white" stop-opacity=".65"/>
+    </linearGradient>
+    <clipPath id="face"><rect width="320" height="202" rx="18"/></clipPath>
+    <g id="chip">
+      <rect width="44" height="34" rx="6" fill="url(#metal)" stroke="#83693f"/>
+      <path d="M0 11h14l5-5V0M0 22h14l5 5v7M14 11v11m30-11H30l-5-5V0m19 22H30l-5 5v7m5-23v11" stroke="#775c33" stroke-opacity=".72"/>
+      <g stroke="white" stroke-width="1.9" stroke-linecap="round" opacity=".9">
+        <path d="M55 13q3 4 0 8m4-11q5 7 0 14m4-17q7 10 0 20m4-23q9 13 0 26"/>
+      </g>
+    </g>
+    <path id="line" d="M-10 121C80 122 106 250 235 65S335 10 350 72"/>
+    <g id="lines" stroke="currentColor" stroke-width=".8">
+      <use href="#line"/><use href="#line" y="4"/><use href="#line" y="8"/>
+      <use href="#line" y="12"/><use href="#line" y="16"/><use href="#line" y="20"/>
+    </g>
+    <g id="wave">
+      <use href="#lines"/><use href="#lines" y="24"/><use href="#lines" y="48"/><use href="#lines" y="72"/>
+    </g>
+    <g id="orbit">
+      <ellipse rx="342" ry="184"/><ellipse rx="353" ry="192"/><ellipse rx="364" ry="200"/>
+    </g>
+  </defs>
+  <g transform="translate(340 300) rotate(-24) scale(.97)" stroke="#80a4c6" stroke-width="1">
+    <use href="#orbit" opacity=".43"/>
+    <circle cx="-342" r="5" fill="#365f8d" stroke="none"/>
+    <circle cx="310" cy="-78" r="6" fill="#d6a241" stroke="none"/>
+  </g>
+  <g transform="translate(466 263) rotate(23) translate(-160 -101)">
+    <rect y="3" width="320" height="202" rx="18" fill="#4a8b86"/>
+    <g clip-path="url(#face)">
+      <rect width="320" height="202" fill="url(#mint)"/>
+      <path d="M325 44Q228 71 202 216H154Q173 44 325-7" fill="white" opacity=".2"/>
+      <path d="M324 138Q270 154 243 214H212Q248 116 324 91" fill="white" opacity=".24"/>
+      <use href="#wave" transform="translate(366 215) rotate(180) scale(.82)" color="white" opacity=".51"/>
+    </g>
+    <rect x=".8" y=".8" width="318.4" height="200.4" rx="17" stroke="url(#edge)" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(211 324) rotate(-21) translate(-160 -101)">
+    <rect y="3" width="320" height="202" rx="18" fill="#102642"/>
+    <g clip-path="url(#face)">
+      <rect width="320" height="202" fill="url(#navy)"/>
+      <path d="M-15-10H283Q105 183-15 86" fill="#fff" opacity=".045"/>
+      <use href="#wave" color="#b3d2ea" opacity=".52"/>
+      <use href="#line" y="16" stroke="url(#metal)" stroke-width="2"/>
+      <use href="#chip" x="34" y="65"/>
+    </g>
+    <rect x=".8" y=".8" width="318.4" height="200.4" rx="17" stroke="url(#edge)" stroke-width="1.6"/>
+  </g>
+</svg>
