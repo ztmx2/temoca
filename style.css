@@ -1,0 +1,148 @@
+:root {
+  --page: #f4f6fa;
+  --surface: #ffffff;
+  --ink: #19283b;
+  --sub: #58687c;
+  --accent: #203f67;
+  --line: #dfe6ef;
+  --soft: #edf3f9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+    "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 20px 64px;
+}
+
+.site {
+  padding: 28px 0 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.site a {
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+}
+
+h1 {
+  margin: 32px 0 8px;
+  font-size: 26px;
+  line-height: 1.45;
+  font-weight: 700;
+}
+
+.date {
+  margin: 0 0 24px;
+  color: var(--sub);
+  font-size: 14px;
+}
+
+h2 {
+  margin: 40px 0 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 19px;
+  line-height: 1.5;
+  font-weight: 700;
+}
+
+h3 {
+  margin: 24px 0 6px;
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 700;
+}
+
+p {
+  margin: 0 0 14px;
+}
+
+p,
+li {
+  line-break: strict;
+  text-wrap: pretty;
+}
+
+ul {
+  margin: 0 0 14px;
+  padding-left: 1.3em;
+}
+
+li {
+  margin: 0 0 4px;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+.box {
+  margin: 0 0 14px;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.box p:last-child,
+.box ul:last-child {
+  margin-bottom: 0;
+}
+
+.lead {
+  margin: 0 0 8px;
+}
+
+.menu {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+}
+
+.menu li {
+  margin: 0 0 12px;
+}
+
+.menu a {
+  display: block;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.foot {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--sub);
+  font-size: 14px;
+}
+
+.foot a {
+  margin-right: 16px;
+}
